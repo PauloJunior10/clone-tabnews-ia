@@ -1,5 +1,7 @@
 export const metadata = {
-  title: "Lista de Nomes",
+  title: "TabNews | Em construção",
+  description:
+    "Estamos reconstruindo o TabNews, um lugar na internet para quem trabalha com tecnologia e precisa consumir conteúdos com Valor concreto.",
 };
 
 export default function RootLayout({ children }) {
