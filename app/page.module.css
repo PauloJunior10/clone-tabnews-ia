@@ -5,7 +5,8 @@
   width: 100%;
   min-height: 100svh;
   padding: 48px 20px;
-  background: radial-gradient(ellipse at top, #e3f4ef, transparent 65%), #f7f9f8;
+  background:
+    radial-gradient(ellipse at top, #e3f4ef, transparent 65%), #f7f9f8;
   color: #172c2a;
 }
 

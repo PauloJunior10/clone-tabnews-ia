@@ -46,11 +46,13 @@ export default function Home() {
       <LaunchConfetti />
       <section className={styles.card} aria-labelledby="page-title">
         <span className={styles.badge}>TabNews · em desenvolvimento</span>
-        <h1 id="page-title" className={styles.title}>Em construção</h1>
+        <h1 id="page-title" className={styles.title}>
+          Em construção
+        </h1>
         <p className={styles.description}>
-          Estamos neste exato momento reconstruindo o TabNews, um lugar na internet
-          para quem trabalha com tecnologia e precisa consumir conteúdos com Valor
-          concreto
+          Estamos neste exato momento reconstruindo o TabNews, um lugar na
+          internet para quem trabalha com tecnologia e precisa consumir
+          conteúdos com Valor concreto
         </p>
         <div className={styles.stat} aria-live="polite">
           <Suspense

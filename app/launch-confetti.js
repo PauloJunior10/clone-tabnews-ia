@@ -12,7 +12,9 @@ export default function LaunchConfetti() {
   useEffect(() => {
     if (complete) return;
 
-    const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const motionPreference = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    );
     function updateViewport() {
       setViewport(
         motionPreference.matches
@@ -43,7 +45,12 @@ export default function LaunchConfetti() {
         colors={colors}
         onConfettiComplete={() => setComplete(true)}
         aria-hidden="true"
-        style={{ position: "fixed", inset: 0, pointerEvents: "none", zIndex: 1 }}
+        style={{
+          position: "fixed",
+          inset: 0,
+          pointerEvents: "none",
+          zIndex: 1,
+        }}
       />
     </Suspense>
   );
